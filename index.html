@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="水口陽斗が開発するiOSアプリのサポートとプライバシーポリシーです。">
+  <title>アプリサポート | 水口陽斗</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+      --muted: color-mix(in srgb, CanvasText 68%, transparent);
+      --line: color-mix(in srgb, CanvasText 14%, transparent);
+      --surface: color-mix(in srgb, Canvas 94%, CanvasText 6%);
+      --accent: #203864;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: CanvasText; background: Canvas; line-height: 1.8; }
+    main { width: min(100% - 40px, 760px); margin: 0 auto; padding: 72px 0 56px; }
+    .eyebrow { margin: 0 0 12px; color: var(--muted); font-size: .85rem; letter-spacing: .08em; }
+    h1 { margin: 0; font-size: clamp(2rem, 7vw, 3rem); line-height: 1.3; letter-spacing: -.04em; }
+    .lead { margin: 18px 0 40px; color: var(--muted); font-size: 1.05rem; }
+    .app-list { display: grid; gap: 18px; }
+    .app-card { padding: 24px; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); }
+    h2 { margin: 0; font-size: 1.25rem; }
+    .description { margin: 6px 0 18px; color: var(--muted); }
+    .links { display: flex; flex-wrap: wrap; gap: 10px; }
+    .links a { display: inline-block; padding: 9px 14px; border: 1px solid var(--line); border-radius: 11px; color: LinkText; background: Canvas; font-weight: 600; text-underline-offset: .2em; }
+    footer { margin-top: 32px; padding-top: 22px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+    @media (prefers-color-scheme: light) { .links a.primary { color: white; background: var(--accent); border-color: var(--accent); text-decoration: none; } }
+    @media (prefers-color-scheme: dark) { .links a.primary { color: white; background: #5578b5; border-color: #5578b5; text-decoration: none; } }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">APP SUPPORT</p>
+    <h1>アプリサポート</h1>
+    <p class="lead">各アプリのサポートページとプライバシーポリシーをご確認いただけます。</p>
+
+    <div class="app-list">
+      <section class="app-card" aria-labelledby="lecta-title">
+        <h2 id="lecta-title">Lecta（講義カメラ）</h2>
+        <p class="description">講義の写真・録音を時間割ごとに整理するアプリです。</p>
+        <nav class="links" aria-label="Lectaのページ">
+          <a class="primary" href="./Lecta/support.html">サポート</a>
+          <a href="./Lecta/privacy-policy.html">プライバシーポリシー</a>
+        </nav>
+      </section>
+
+      <section class="app-card" aria-labelledby="schedule-title">
+        <h2 id="schedule-title">大学生のカレンダー</h2>
+        <p class="description">大学生活の予定や授業を管理するカレンダーアプリです。</p>
+        <nav class="links" aria-label="大学生のカレンダーのページ">
+          <a class="primary" href="./DaigakuSchedule/support.html">サポート</a>
+          <a href="./DaigakuSchedule/privacy-policy.html">プライバシーポリシー</a>
+        </nav>
+      </section>
+    </div>
+
+    <footer>© haru-develop</footer>
+  </main>
+</body>
+</html>
